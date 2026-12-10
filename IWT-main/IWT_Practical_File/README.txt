@@ -1,5 +1,5 @@
 INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
-Name: Tanvi | Roll No.: 2610990006 | B.E. (CSE), Sem 1, Chitkara University, Punjab
+Name: Divya | Roll No.: 2610990775 | B.E. (CSE), Sem 1, Chitkara University, Punjab
 Submitted to: Dr. Abhishek Khanna
 
 FOLDER STRUCTURE
